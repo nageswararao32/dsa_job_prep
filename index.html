@@ -563,6 +563,7 @@ $('#bDl').onclick = () => {
     a.download = `prep-backup-${TODAY}.json`; document.body.appendChild(a); a.click(); a.remove(); msg('Backup downloaded.', true); }
   catch (e) { msg('Download is blocked here. Use “Copy backup” and paste it into a note.', false); }
 };
+if (window.claude) $('#bDl').classList.add('hide');
 $('#bCp').onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(S)); msg('Backup copied. Paste it into a note or email to yourself.', true); } catch (e) { msg('Copy is blocked here. Use “Download backup”.', false); } };
 $('#bIn').onchange = async e => {
   const f = e.target.files[0]; if (!f) return;
