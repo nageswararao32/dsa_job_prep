@@ -1,7 +1,7 @@
 # DSA & Java Full Stack Job Prep Tracker
 
 A day-by-day interview prep tracker for a Java Full Stack developer (2+ yrs) targeting **8-10 LPA** roles.
-Plan runs **7 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
+Plan runs **10 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
 
 **Live site:** https://nageswararao32.github.io/dsa_job_prep/
 
@@ -11,6 +11,7 @@ Plan runs **7 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
 - **Topics** - 115 topics: Core Java, Spring Boot, JPA, Security, SQL, Git, Docker, Kubernetes, CI/CD, Microservices, Kafka, AWS, Spring AI, LLD, HLD, React/Next.js, project, resume, behavioral.
 - **Plan** - all 21 weeks.
 - **Job Hunt** - application tracker.
+- **Health** - home workout of the day (push / legs / pull), veg + non-veg meals with a protein counter, water, steps, and a weekly body-measurement log with trend charts.
 - **Routine** - weekday / Saturday / Sunday schedule, practice platforms, backup & restore.
 
 Progress is saved in your browser (localStorage). Use **Routine -> Backup & restore** to move it between devices.
