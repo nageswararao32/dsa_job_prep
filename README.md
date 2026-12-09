@@ -11,7 +11,7 @@ Plan runs **10 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
 - **Topics** - 115 topics: Core Java, Spring Boot, JPA, Security, SQL, Git, Docker, Kubernetes, CI/CD, Microservices, Kafka, AWS, Spring AI, LLD, HLD, React/Next.js, project, resume, behavioral.
 - **Plan** - all 21 weeks.
 - **Job Hunt** - application tracker.
-- **Health** - home workout of the day (push / legs / pull), veg + non-veg meals with a protein counter, water, steps, and a monthly body-measurement log with trend charts (diet starts Mon 14 Dec).
+- **Health** - home workout of the day (push / legs / pull), veg + non-veg meals with a protein counter, water, steps, and a monthly body-measurement log with trend charts (health plan - workouts + diet - starts Mon 14 Dec).
 - **Routine** - weekday / Saturday / Sunday schedule, practice platforms, backup & restore.
 
 Progress is saved in your browser (localStorage). Use **Routine -> Backup & restore** to move it between devices.
