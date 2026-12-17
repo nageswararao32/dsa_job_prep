@@ -1,7 +1,7 @@
 # DSA & Java Full Stack Job Prep Tracker
 
 A day-by-day interview prep tracker for a Java Full Stack developer (2+ yrs) targeting **8-10 LPA** roles.
-Plan runs **14 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
+Plan runs **21 Dec 2026 -> 30 Apr 2027** (festival break 11-17 Jan 2027).
 
 **Live site:** https://nageswararao32.github.io/dsa_job_prep/
 
